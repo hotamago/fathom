@@ -1,0 +1,6 @@
+{
+  "uuid": "fathom-test-helper@local",
+  "name": "Fathom test helper",
+  "description": "Headless test sessions only: enables unsafe mode so that the tests can run code in the shell. Never install this in a real session.",
+  "shell-version": ["50"]
+}

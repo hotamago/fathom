@@ -20,7 +20,6 @@ unknown words fall back to the default.
 | `size-unit` | enum | `'binary'` | `binary`, `decimal` | Sizes in GiB (1024) or GB (1000) |
 | `hide-inactive` | bool | `true` |  | Hide sensors that report nothing, such as unconnected fans |
 | `cards` | list | `['cpu', 'memory', 'gpu', 'network', 'storage', 'sensors', 'battery', 'system']` |  | Cards in the menu, in order |
-| `pause-in-fullscreen` | bool | `true` |  | Stop measuring while a fullscreen window covers the top bar |
 | `monitor-app` | text | `''` |  | Desktop file id or command of the system monitor to open (empty = find one) |
 | `vitals-imported` | bool | `false` |  | Settings of the Vitals extension were already taken over |
 | `debug-logging` | bool | `false` |  | Verbose logging to the journal |

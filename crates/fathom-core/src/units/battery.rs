@@ -20,7 +20,8 @@ pub fn find(context: &Context, emit: &mut Emit<'_>) {
         if fields.get("SCOPE").is_some_and(|s| s == "Device") {
             // Mouse, keyboard, headset. Asking one may go over the air.
             let model = fields.get("MODEL_NAME").cloned().unwrap_or_else(|| name.clone());
-            let metric = percent(format!("battery.{}.percent", slug(&model)), "Charge").device(model);
+            let metric =
+                percent(format!("battery.{}.percent", slug(&model)), "Charge").limits(20.0, 10.0).device(model);
             let unit = Battery { probe, watts: None, only_charge: true };
             emit(Found::new(format!("battery {name}"), vec![metric], unit).min_period(60));
             continue;
@@ -30,7 +31,7 @@ pub fn find(context: &Context, emit: &mut Emit<'_>) {
             Metric::new(format!("battery.{id}.{field}"), Group::Battery, kind, label).source(&name)
         };
         let metrics = vec![
-            percent(format!("battery.{id}.percent"), "Charge"),
+            percent(format!("battery.{id}.percent"), "Charge").limits(20.0, 10.0),
             metric("state", Kind::BatteryState, "State"),
             metric("power", Kind::Watt, "Power"),
             metric("time", Kind::Seconds, "Time left"),

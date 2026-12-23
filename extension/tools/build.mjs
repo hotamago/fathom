@@ -5,7 +5,7 @@
 //   3. schemas are compiled
 //   4. sanity checks on the output (no .ts imports left, required files present)
 import {execFileSync} from 'node:child_process';
-import {cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync} from 'node:fs';
+import {cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync} from 'node:fs';
 import {dirname, join, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
@@ -16,8 +16,12 @@ const data = join(root, 'data');
 rmSync(dist, {recursive: true, force: true});
 execFileSync(join(root, 'node_modules', '.bin', 'tsc'), ['-p', join(root, 'tsconfig.json')], {stdio: 'inherit'});
 
-for (const entry of ['metadata.json', 'stylesheet.css', 'icons', 'schemas'])
+for (const entry of ['metadata.json', 'icons', 'schemas'])
     cpSync(join(data, entry), join(dist, entry), {recursive: true});
+// GNOME Shell loads exactly one file, the one for the current style.
+const css = name => readFileSync(join(data, name), 'utf8');
+for (const style of ['dark', 'light'])
+    writeFileSync(join(dist, `stylesheet-${style}.css`), `${css('stylesheet.css')}\n${css(`stylesheet-${style}.css`)}`);
 execFileSync('glib-compile-schemas', ['--strict', join(dist, 'schemas')], {stdio: 'inherit'});
 
 function walk(dir) {
@@ -36,7 +40,7 @@ for (const file of walk(dist).filter(f => f.endsWith('.js'))) {
             problems.push(`${relative(root, file)}: bad import ${match[1]}`);
     }
 }
-for (const required of ['extension.js', 'prefs.js', 'metadata.json', 'stylesheet.css', 'schemas/gschemas.compiled'])
+for (const required of ['extension.js', 'prefs.js', 'metadata.json', 'stylesheet-dark.css', 'schemas/gschemas.compiled'])
     if (!existsSync(join(dist, required)))
         problems.push(`missing dist/${required}`);
 

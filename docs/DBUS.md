@@ -19,6 +19,7 @@ A value that is not available right now (sensor failed, card asleep, device unpl
 
 - `GetCatalog() → (u generation, a(ssssssddd) metrics, a{ss} info)`
   - Metric: id, group, kind, label, device, source, maximum, warning, critical. The last three are NaN when unknown.
+    When critical is lower than warning, low values are the bad ones, as with the charge of a battery.
   - `group`: `cpu`, `memory`, `gpu`, `network`, `storage`, `temperature`, `fan`, `voltage`, `power`, `battery`,
     `system`.
   - `kind` is the unit of the value: `percent` (0 to 100), `bytes`, `rate` (bytes per second), `celsius`, `rpm`,

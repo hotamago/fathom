@@ -45,8 +45,6 @@ export const SETTINGS = {
         summary: 'Hide sensors that report nothing, such as unconnected fans'},
     'cards': {type: 'as', default: [...CARDS],
         summary: 'Cards in the menu, in order'},
-    'pause-in-fullscreen': {type: 'b', default: true,
-        summary: 'Stop measuring while a fullscreen window covers the top bar'},
     'monitor-app': {type: 's', default: '',
         summary: 'Desktop file id or command of the system monitor to open (empty = find one)'},
     'vitals-imported': {type: 'b', default: false,

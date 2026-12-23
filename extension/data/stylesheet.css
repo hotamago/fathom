@@ -1,0 +1,52 @@
+/* Colors of text, hover and focus come from the shell theme. Only the accent and the two limits are set here. */
+
+/* ----- top bar ----- */
+
+.fathom-chips { spacing: 10px; }
+.fathom-chip { spacing: 4px; }
+.fathom-chip-icon { icon-size: 14px; }
+.fathom-chip-value {
+    font-feature-settings: "tnum";
+    text-align: right;
+}
+.fathom-chip-value.fathom-warning { color: #f5c211; }
+.fathom-chip-value.fathom-critical { color: #ff7b63; }
+
+/* ----- menu ----- */
+
+.fathom-view { width: 420px; spacing: 6px; }
+.fathom-list { spacing: 2px; }
+.fathom-notice { padding: 6px 12px; }
+
+.fathom-section { border-radius: 12px; }
+.fathom-section.fathom-open { background-color: rgba(128, 128, 128, 0.12); }
+
+.fathom-head { border-radius: 12px; padding: 7px 10px; }
+.fathom-head > StBoxLayout { spacing: 10px; }
+.fathom-section-icon { icon-size: 18px; }
+.fathom-names { width: 162px; }
+.fathom-title { font-weight: bold; }
+.fathom-note { font-size: 0.82em; }
+.fathom-values { width: 86px; }
+.fathom-value { font-feature-settings: "tnum"; text-align: right; }
+.fathom-headline { font-weight: bold; }
+.fathom-second { font-size: 0.82em; }
+.fathom-arrow { icon-size: 14px; }
+
+.fathom-graph { color: -st-accent-color; }
+.fathom-spark { height: 30px; }
+.fathom-large { height: 72px; }
+.fathom-bars { height: 28px; margin-top: 8px; margin-bottom: 4px; }
+
+.fathom-details { padding: 0 10px 10px 10px; }
+.fathom-top { font-size: 0.75em; font-feature-settings: "tnum"; }
+.fathom-device { font-size: 0.82em; font-weight: bold; padding: 8px 6px 2px 6px; }
+.fathom-row { border-radius: 8px; padding: 3px 6px; font-weight: normal; }
+.fathom-row > StBoxLayout { spacing: 8px; }
+.fathom-pair { spacing: 12px; }
+.fathom-extra { font-size: 0.82em; }
+.fathom-pin { icon-size: 12px; color: -st-accent-color; }
+
+.fathom-footer { spacing: 6px; }
+.fathom-action { border-radius: 10px; padding: 6px 10px; font-weight: normal; }
+.fathom-action > StBoxLayout { spacing: 8px; }
