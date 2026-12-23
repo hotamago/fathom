@@ -265,7 +265,7 @@ msgstr "%s trên %s"
 
 #, javascript-format
 msgid "%s free of %s"
-msgstr "Còn trống %s trên %s"
+msgstr "Trống %s / %s"
 
 #, javascript-format
 msgid "Wi-Fi %s"

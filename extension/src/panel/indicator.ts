@@ -101,7 +101,7 @@ export class Indicator extends PanelMenu.Button {
         indicator.popup.box.add_child(indicator.holder);
         indicator.popup.actor.add_style_class_name('fathom-menu');
         // The shell destroys the whole stage when it quits, without switching extensions off first.
-        scope.connect(indicator, 'destroy', () => {
+        indicator.connect('destroy', () => {
             indicator.gone = true;
             indicator.chips = [];
         });
