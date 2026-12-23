@@ -89,6 +89,7 @@ export class Indicator extends PanelMenu.Button {
     holder!: St.Bin;
     private chips: Chip[] = [];
     private icons!: Icons;
+    private gone = false;
 
     static create(scope: Scope, icons: Icons): Indicator {
         const indicator = new Indicator(0.5, 'Fathom', false);
@@ -99,6 +100,11 @@ export class Indicator extends PanelMenu.Button {
         indicator.holder = new St.Bin({x_expand: true, y_expand: true});
         indicator.popup.box.add_child(indicator.holder);
         indicator.popup.actor.add_style_class_name('fathom-menu');
+        // The shell destroys the whole stage when it quits, without switching extensions off first.
+        scope.connect(indicator, 'destroy', () => {
+            indicator.gone = true;
+            indicator.chips = [];
+        });
         scope.add(() => indicator.release());
         return indicator;
     }
@@ -120,6 +126,8 @@ export class Indicator extends PanelMenu.Button {
     }
 
     fill(ids: readonly string[], metricOf: (id: string) => Metric | undefined, look: PanelLook): void {
+        if (this.gone)
+            return;
         this.row.destroy_all_children();
         this.chips = ids.map(id => new Chip(id, metricOf(id), look, this.icons));
         for (const chip of this.chips)
@@ -134,10 +142,13 @@ export class Indicator extends PanelMenu.Button {
     }
 
     setOffline(offline: boolean): void {
-        this.row.opacity = offline ? 140 : 255;
+        if (!this.gone)
+            this.row.opacity = offline ? 140 : 255;
     }
 
     private release(): void {
+        if (this.gone)
+            return;
         const menu = this.popup;
         quietly(() => menu.close(BoxPointer.PopupAnimation.NONE));
         // The panel connects to the menu with connectObject(). A menu is not a GObject, so nothing ever undoes that

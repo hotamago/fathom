@@ -245,6 +245,7 @@ export class SectionView {
 
         this.value.set(tr(section.prefixes[0]) + text(section.value), level(section.value));
         const second = section.second.find(id => value(id) > 0) ?? section.second[0];
+        this.second.actor.visible = second !== undefined;
         if (second)
             this.second.set(tr(section.prefixes[1]) + text(second), level(second));
         const {template, ids} = section.note(value);
