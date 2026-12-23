@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=io.github.hotamago.Fathom
+Exec=/usr/bin/fathom run
+SystemdService=fathom.service

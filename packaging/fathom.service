@@ -1,0 +1,21 @@
+[Unit]
+Description=Fathom: system monitor service for the GNOME Shell top bar
+StartLimitIntervalSec=60
+StartLimitBurst=10
+
+[Service]
+Type=dbus
+BusName=io.github.hotamago.Fathom
+ExecStart=/usr/bin/fathom run
+Restart=on-failure
+RestartSec=2
+NotifyAccess=main
+WatchdogSec=30
+Slice=background.slice
+MemoryMax=192M
+TasksMax=64
+NoNewPrivileges=yes
+LockPersonality=yes
+RestrictRealtime=yes
+SystemCallArchitectures=native
+Environment=RUST_LOG=info

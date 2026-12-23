@@ -1,0 +1,99 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libglib2.0-bin shellcheck gettext zip
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: extension/package-lock.json
+      - run: npm ci --no-audit --no-fund
+        working-directory: extension
+      - name: Decide version and tag
+        id: ver
+        shell: bash
+        run: |
+          MANIFEST_VERSION=$(awk '
+              /^\[workspace\.package\]/ { section = "workspace"; next }
+              /^\[package\]/ { section = "package"; next }
+              /^\[/ { section = "" }
+              section != "" && /^version[[:space:]]*=/ { sub(/^[^"]*"/, ""); sub(/".*$/, ""); print; exit }
+          ' Cargo.toml)
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+              VERSION=${GITHUB_REF_NAME#v}
+              TAG=$GITHUB_REF_NAME
+              if [[ "$VERSION" != "$MANIFEST_VERSION" ]]; then
+                  echo "::error::tag $TAG does not match version $MANIFEST_VERSION in Cargo.toml"
+                  exit 1
+              fi
+              IS_TAG=1
+          else
+              VERSION=$MANIFEST_VERSION
+              TAG=v$VERSION
+              IS_TAG=0
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "is_tag=$IS_TAG" >> "$GITHUB_OUTPUT"
+      - name: Checks
+        run: scripts/check.sh
+      - name: Build release files
+        env:
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: scripts/package-release.sh "$VERSION"
+      - name: Create GitHub Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.ver.outputs.tag }}
+          VERSION: ${{ steps.ver.outputs.version }}
+          IS_TAG: ${{ steps.ver.outputs.is_tag }}
+        run: |
+          NOTES=$(mktemp)
+          trap 'rm -f "$NOTES"' EXIT
+          if [[ -f CHANGELOG.md ]]; then
+              awk -v ver="$VERSION" '
+                  BEGIN { gsub(/\./, "[.]", ver) }
+                  !found && $0 ~ "^#+[[:space:]]*\\[?" ver "\\]?([[:space:]]|$)" {
+                      match($0, /^#+/)
+                      level = RLENGTH
+                      found = 1
+                      next
+                  }
+                  found {
+                      if (match($0, /^#+/) && RLENGTH <= level) exit
+                      print
+                  }
+              ' CHANGELOG.md > "$NOTES"
+          fi
+          FILES=(dist/fathom_*.deb "dist/fathom@hotamago.github.io.shell-extension.zip" dist/SHA256SUMS)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+              echo "release $TAG exists, uploading files"
+              gh release upload "$TAG" "${FILES[@]}" --clobber
+          else
+              ARGS=(--target "$GITHUB_SHA" --title "Fathom $TAG")
+              if [[ "$IS_TAG" == 1 ]]; then
+                  ARGS+=(--verify-tag)
+              fi
+              if [[ -s "$NOTES" ]]; then
+                  ARGS+=(--notes-file "$NOTES")
+              else
+                  ARGS+=(--generate-notes)
+              fi
+              gh release create "$TAG" "${FILES[@]}" "${ARGS[@]}"
+          fi
