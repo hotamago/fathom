@@ -29,6 +29,8 @@ export class MenuView {
     private readonly notice = new St.Label({style_class: 'fathom-notice', visible: false});
     private views: SectionView[] = [];
     private open: string | null = null;
+    /** Just unfolded: bring it into view once its size is known. */
+    private reveal: SectionView | null = null;
 
     constructor(icons: Icons, actions: MenuActions) {
         this.icons = icons;
@@ -36,6 +38,12 @@ export class MenuView {
         this.notice.clutter_text.line_wrap = true;
         this.scroll = new St.ScrollView({style_class: 'fathom-scroll', child: this.list, x_expand: true, y_expand: true,
             hscrollbar_policy: St.PolicyType.NEVER, overlay_scrollbars: true});
+        this.scroll.vadjustment.connect('changed', () => {
+            const view = this.reveal;
+            this.reveal = null;
+            if (view)
+                this.showWhole(view.actor);
+        });
         this.actor.add_child(this.notice);
         this.actor.add_child(this.scroll);
         this.actor.add_child(this.footer());
@@ -74,8 +82,19 @@ export class MenuView {
         }
     }
 
+    /** Scroll as little as needed; the head stays visible when the section is taller than the menu. */
+    private showWhole(actor: Clutter.Actor): void {
+        const {value, page_size: page} = this.scroll.vadjustment;
+        const {y1, y2} = actor.get_allocation_box();
+        if (y2 > value + page)
+            this.scroll.vadjustment.value = Math.min(y1, y2 - page);
+        else if (y1 < value)
+            this.scroll.vadjustment.value = y1;
+    }
+
     toggle(key: string): void {
         this.open = this.open === key ? null : key;
+        this.reveal = this.views.find(view => view.section.key === this.open) ?? null;
         for (const view of this.views) {
             if (view.section.key === this.open)
                 view.expand(true);

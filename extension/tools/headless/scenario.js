@@ -124,6 +124,20 @@ await scenario([
         reload();
         await until('back', 35000, VALUES);
     }],
+    ['the settings window opens and takes over Vitals again', async () => {
+        await shell(`runtime.settings.set('pinned', ['load.1', 'gone.metric', 'memory.used']); return true`);
+        await shell('runtime.extension.openPreferences(); return true');
+        await until('window', 15000, 'return global.get_window_actors().length > 0');
+        await sleep(2500);
+        const area = () => shell(`const r = global.get_window_actors().at(-1).meta_window.get_frame_rect();
+            return [r.x, r.y, r.width, r.height]`);
+        await shot('prefs', ...await area());
+        await shell(`runtime.settings.gsettings.reset('pinned');
+            runtime.settings.set('vitals-imported', false); return true`);
+        await until('Vitals', 3000, `return runtime.settings.get('pinned')[0] === 'memory.percent' && chips().length === 4`);
+        await shell('global.get_window_actors().forEach(a => a.meta_window.delete(global.get_current_time())); return true');
+        await until('closed', 5000, 'return global.get_window_actors().length === 0');
+    }],
     ['switching off and on leaves nothing behind', async () => {
         for (let i = 0; i < 5; i++) {
             run('gnome-extensions', 'disable', 'fathom@hotamago.github.io');

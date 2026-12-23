@@ -5,7 +5,7 @@
 //   3. schemas are compiled
 //   4. sanity checks on the output (no .ts imports left, required files present)
 import {execFileSync} from 'node:child_process';
-import {cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync} from 'node:fs';
+import {cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync} from 'node:fs';
 import {dirname, join, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
@@ -22,6 +22,12 @@ for (const entry of ['metadata.json', 'icons', 'schemas'])
 const css = name => readFileSync(join(data, name), 'utf8');
 for (const style of ['dark', 'light'])
     writeFileSync(join(dist, `stylesheet-${style}.css`), `${css('stylesheet.css')}\n${css(`stylesheet-${style}.css`)}`);
+const po = join(root, '..', 'po');
+for (const file of existsSync(po) ? readdirSync(po).filter(name => name.endsWith('.po')) : []) {
+    const target = join(dist, 'locale', file.slice(0, -3), 'LC_MESSAGES');
+    mkdirSync(target, {recursive: true});
+    execFileSync('msgfmt', ['--check', '-o', join(target, 'fathom.mo'), join(po, file)], {stdio: 'inherit'});
+}
 execFileSync('glib-compile-schemas', ['--strict', join(dist, 'schemas')], {stdio: 'inherit'});
 
 function walk(dir) {

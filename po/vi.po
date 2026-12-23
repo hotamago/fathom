@@ -1,0 +1,500 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: fathom\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-23 12:00+0700\n"
+"Last-Translator: hotamago <24850901+hotamago@users.noreply.github.com>\n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Usage"
+msgstr "Mức dùng"
+
+msgid "User"
+msgstr "Người dùng"
+
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "Waiting for disks"
+msgstr "Đang chờ ổ đĩa"
+
+msgid "Frequency"
+msgstr "Xung nhịp"
+
+msgid "Highest frequency"
+msgstr "Xung nhịp cao nhất"
+
+msgid "Power"
+msgstr "Công suất"
+
+#, javascript-format
+msgid "Core %d"
+msgstr "Nhân %d"
+
+#, javascript-format
+msgid "Core %d frequency"
+msgstr "Xung nhịp nhân %d"
+
+#, javascript-format
+msgid "Power of processor %d"
+msgstr "Công suất bộ xử lý %d"
+
+msgid "Used"
+msgstr "Đã dùng"
+
+msgid "Available"
+msgstr "Khả dụng"
+
+msgid "Cached"
+msgstr "Bộ đệm"
+
+msgid "Free"
+msgstr "Còn trống"
+
+msgid "Total"
+msgstr "Tổng"
+
+msgid "Swap usage"
+msgstr "Mức dùng swap"
+
+msgid "Swap used"
+msgstr "Swap đã dùng"
+
+msgid "Swap total"
+msgstr "Swap tổng"
+
+msgid "Compressed memory: content"
+msgstr "Bộ nhớ nén: nội dung"
+
+msgid "Compressed memory: size in RAM"
+msgstr "Bộ nhớ nén: kích thước trong RAM"
+
+msgid "Compression"
+msgstr "Mức nén"
+
+msgid "Download"
+msgstr "Tải xuống"
+
+msgid "Upload"
+msgstr "Tải lên"
+
+msgid "Received"
+msgstr "Đã nhận"
+
+msgid "Sent"
+msgstr "Đã gửi"
+
+msgid "Wi-Fi quality"
+msgstr "Chất lượng Wi-Fi"
+
+msgid "Wi-Fi signal"
+msgstr "Tín hiệu Wi-Fi"
+
+msgid "Ethernet"
+msgstr "Ethernet"
+
+msgid "Mobile broadband"
+msgstr "Mạng di động"
+
+msgid "Read"
+msgstr "Đọc"
+
+msgid "Write"
+msgstr "Ghi"
+
+msgid "Busy"
+msgstr "Bận"
+
+msgid "Space used"
+msgstr "Phần đã dùng"
+
+msgid "Size"
+msgstr "Dung lượng"
+
+msgid "Memory usage"
+msgstr "Mức dùng bộ nhớ"
+
+msgid "Memory used"
+msgstr "Bộ nhớ đã dùng"
+
+msgid "Memory"
+msgstr "Bộ nhớ"
+
+msgid "Temperature"
+msgstr "Nhiệt độ"
+
+msgid "Hottest spot"
+msgstr "Điểm nóng nhất"
+
+msgid "Memory temperature"
+msgstr "Nhiệt độ bộ nhớ"
+
+msgid "Clock"
+msgstr "Xung nhịp"
+
+msgid "Memory clock"
+msgstr "Xung nhịp bộ nhớ"
+
+msgid "Fan"
+msgstr "Quạt"
+
+msgid "Video encoder"
+msgstr "Bộ mã hoá video"
+
+msgid "Video decoder"
+msgstr "Bộ giải mã video"
+
+msgid "Active time"
+msgstr "Thời gian hoạt động"
+
+msgid "Average"
+msgstr "Trung bình"
+
+msgid "Highest"
+msgstr "Cao nhất"
+
+msgid "Processor"
+msgstr "Bộ xử lý"
+
+msgid "Mainboard"
+msgstr "Bo mạch chủ"
+
+msgid "Laptop"
+msgstr "Laptop"
+
+#, javascript-format
+msgid "Memory module %d"
+msgstr "Thanh RAM %d"
+
+msgid "USB-C port"
+msgstr "Cổng USB-C"
+
+#, javascript-format
+msgid "Fan %d"
+msgstr "Quạt %d"
+
+#, javascript-format
+msgid "Input %d"
+msgstr "Đầu vào %d"
+
+#, javascript-format
+msgid "Sensor %d"
+msgstr "Cảm biến %d"
+
+#, javascript-format
+msgid "Package id %d"
+msgstr "Toàn chip %d"
+
+msgid "Voltage"
+msgstr "Điện áp"
+
+msgid "Current"
+msgstr "Dòng điện"
+
+msgid "Charge"
+msgstr "Mức pin"
+
+msgid "State"
+msgstr "Trạng thái"
+
+msgid "Time left"
+msgstr "Thời gian còn lại"
+
+msgid "Energy"
+msgstr "Năng lượng"
+
+msgid "Energy when full"
+msgstr "Năng lượng khi đầy"
+
+msgid "Health"
+msgstr "Độ khoẻ"
+
+msgid "Charge cycles"
+msgstr "Số chu kỳ sạc"
+
+msgid "Load, 1 minute"
+msgstr "Tải, 1 phút"
+
+msgid "Load, 5 minutes"
+msgstr "Tải, 5 phút"
+
+msgid "Load, 15 minutes"
+msgstr "Tải, 15 phút"
+
+msgid "Running threads"
+msgstr "Luồng đang chạy"
+
+msgid "Threads"
+msgstr "Luồng"
+
+msgid "Up for"
+msgstr "Đã chạy"
+
+msgid "Open files"
+msgstr "Tệp đang mở"
+
+msgid "Waiting for the processor"
+msgstr "Đang chờ bộ xử lý"
+
+msgid "Waiting for memory"
+msgstr "Đang chờ bộ nhớ"
+
+msgid "Network"
+msgstr "Mạng"
+
+msgid "Storage"
+msgstr "Ổ đĩa"
+
+msgid "Sensors"
+msgstr "Cảm biến"
+
+msgid "Graphics"
+msgstr "Đồ hoạ"
+
+msgid "Battery"
+msgstr "Pin"
+
+#, javascript-format
+msgid "%s of %s"
+msgstr "%s trên %s"
+
+#, javascript-format
+msgid "%s free of %s"
+msgstr "Còn trống %s trên %s"
+
+#, javascript-format
+msgid "Wi-Fi %s"
+msgstr "Wi-Fi %s"
+
+#, javascript-format
+msgid "Average %s"
+msgstr "Trung bình %s"
+
+#, javascript-format
+msgid "Up for %s"
+msgstr "Đã chạy %s"
+
+msgid "Asleep"
+msgstr "Đang ngủ"
+
+#, javascript-format
+msgid "Full in %s"
+msgstr "Đầy sau %s"
+
+#, javascript-format
+msgid "%s left"
+msgstr "Còn %s"
+
+msgid "Charging"
+msgstr "Đang sạc"
+
+msgid "Discharging"
+msgstr "Đang xả"
+
+msgid "Not charging"
+msgstr "Không sạc"
+
+msgid "Full"
+msgstr "Đầy"
+
+msgid "Swap "
+msgstr "Swap "
+
+msgid "R "
+msgstr "Đ "
+
+msgid "W "
+msgstr "G "
+
+msgid "Load "
+msgstr "Tải "
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid ""
+"The Fathom service is not installed. Install the package that came with this "
+"extension."
+msgstr ""
+"Dịch vụ Fathom chưa được cài đặt. Hãy cài đặt gói đi kèm tiện ích này."
+
+msgid "The Fathom service does not answer. Trying again…"
+msgstr "Dịch vụ Fathom không trả lời. Đang thử lại…"
+
+msgid "Top bar"
+msgstr "Thanh trên cùng"
+
+msgid "Shown metrics"
+msgstr "Mục hiển thị"
+
+msgid "Add…"
+msgstr "Thêm…"
+
+msgid "Place"
+msgstr "Vị trí"
+
+msgid "Part of the top bar"
+msgstr "Phần của thanh trên cùng"
+
+msgid "Left"
+msgstr "Trái"
+
+msgid "Center"
+msgstr "Giữa"
+
+msgid "Right"
+msgstr "Phải"
+
+msgid "Place inside that part"
+msgstr "Vị trí trong phần đó"
+
+msgid "0 = first, -1 = last"
+msgstr "0 = đầu, -1 = cuối"
+
+msgid "Look"
+msgstr "Giao diện"
+
+msgid "Show icons"
+msgstr "Hiện biểu tượng"
+
+msgid "An icon next to each value in the top bar"
+msgstr "Biểu tượng cạnh mỗi giá trị trên thanh trên cùng"
+
+msgid "Fixed width"
+msgstr "Chiều rộng cố định"
+
+msgid "Reserve room for the widest value so the top bar does not move"
+msgstr "Giữ chỗ cho giá trị rộng nhất để thanh trên cùng không xê dịch"
+
+msgid "Highlight warnings"
+msgstr "Đánh dấu cảnh báo"
+
+msgid "Color values that reach their warning or critical limit"
+msgstr "Tô màu các giá trị đạt mức cảnh báo hoặc nguy hiểm"
+
+msgid "Update interval"
+msgstr "Chu kỳ cập nhật"
+
+msgid "Seconds between updates of the top bar"
+msgstr "Số giây giữa các lần cập nhật thanh trên cùng"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Cards"
+msgstr "Thẻ"
+
+msgid "Behavior"
+msgstr "Hành vi"
+
+msgid "Seconds between updates while the menu is open"
+msgstr "Số giây giữa các lần cập nhật khi mở menu"
+
+msgid "Hide inactive sensors"
+msgstr "Ẩn cảm biến không hoạt động"
+
+msgid "Leave out fans and inputs that report nothing"
+msgstr "Bỏ qua quạt và đầu vào không báo gì"
+
+msgid "System monitor"
+msgstr "Trình giám sát hệ thống"
+
+msgid "Desktop file id or command, empty to find one automatically"
+msgstr "ID tệp desktop hoặc lệnh, để trống để tự tìm"
+
+msgid "Units"
+msgstr "Đơn vị"
+
+msgid "Celsius (°C)"
+msgstr "Độ C (°C)"
+
+msgid "Fahrenheit (°F)"
+msgstr "Độ F (°F)"
+
+msgid "Network traffic"
+msgstr "Lưu lượng mạng"
+
+msgid "Bytes"
+msgstr "Byte"
+
+msgid "Bits"
+msgstr "Bit"
+
+msgid "Sizes"
+msgstr "Dung lượng"
+
+msgid "GiB (1024)"
+msgstr "GiB (1024)"
+
+msgid "GB (1000)"
+msgstr "GB (1000)"
+
+msgid "Extra digit"
+msgstr "Thêm chữ số"
+
+msgid "One more digit after the decimal point"
+msgstr "Thêm một chữ số sau dấu thập phân"
+
+msgid "About"
+msgstr "Giới thiệu"
+
+msgid "Service"
+msgstr "Dịch vụ"
+
+msgid "Checking…"
+msgstr "Đang kiểm tra…"
+
+msgid "Vitals settings"
+msgstr "Cài đặt Vitals"
+
+msgid "Take the settings of the Vitals extension over again"
+msgstr "Lấy lại cài đặt của tiện ích Vitals"
+
+msgid "Take over settings of Vitals again"
+msgstr "Lấy lại cài đặt của Vitals"
+
+msgid "Debug logging"
+msgstr "Ghi log gỡ lỗi"
+
+msgid "Verbose logging to the journal"
+msgstr "Ghi log chi tiết vào journal"
+
+msgid "Not on this machine at the moment"
+msgstr "Hiện không có trên máy này"
+
+msgid "Move up"
+msgstr "Chuyển lên"
+
+msgid "Move down"
+msgstr "Chuyển xuống"
+
+msgid "Remove"
+msgstr "Xoá"
+
+msgid "Add metric"
+msgstr "Thêm số liệu"
+
+msgid "The service is not running."
+msgstr "Dịch vụ không chạy."
+
+msgid "Search metrics"
+msgstr "Tìm số liệu"
+
+msgid "No metric matches."
+msgstr "Không có số liệu phù hợp."
+
+#, javascript-format
+msgid "Version %s"
+msgstr "Phiên bản %s"
+
+msgid "Not installed"
+msgstr "Chưa cài đặt"
+
+msgid "Does not answer"
+msgstr "Không trả lời"
+

@@ -1,0 +1,503 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the fathom package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: fathom\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Usage"
+msgstr ""
+
+msgid "User"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Waiting for disks"
+msgstr ""
+
+msgid "Frequency"
+msgstr ""
+
+msgid "Highest frequency"
+msgstr ""
+
+msgid "Power"
+msgstr ""
+
+#, javascript-format
+msgid "Core %d"
+msgstr ""
+
+#, javascript-format
+msgid "Core %d frequency"
+msgstr ""
+
+#, javascript-format
+msgid "Power of processor %d"
+msgstr ""
+
+msgid "Used"
+msgstr ""
+
+msgid "Available"
+msgstr ""
+
+msgid "Cached"
+msgstr ""
+
+msgid "Free"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "Swap usage"
+msgstr ""
+
+msgid "Swap used"
+msgstr ""
+
+msgid "Swap total"
+msgstr ""
+
+msgid "Compressed memory: content"
+msgstr ""
+
+msgid "Compressed memory: size in RAM"
+msgstr ""
+
+msgid "Compression"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Upload"
+msgstr ""
+
+msgid "Received"
+msgstr ""
+
+msgid "Sent"
+msgstr ""
+
+msgid "Wi-Fi quality"
+msgstr ""
+
+msgid "Wi-Fi signal"
+msgstr ""
+
+msgid "Ethernet"
+msgstr ""
+
+msgid "Mobile broadband"
+msgstr ""
+
+msgid "Read"
+msgstr ""
+
+msgid "Write"
+msgstr ""
+
+msgid "Busy"
+msgstr ""
+
+msgid "Space used"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Memory usage"
+msgstr ""
+
+msgid "Memory used"
+msgstr ""
+
+msgid "Memory"
+msgstr ""
+
+msgid "Temperature"
+msgstr ""
+
+msgid "Hottest spot"
+msgstr ""
+
+msgid "Memory temperature"
+msgstr ""
+
+msgid "Clock"
+msgstr ""
+
+msgid "Memory clock"
+msgstr ""
+
+msgid "Fan"
+msgstr ""
+
+msgid "Video encoder"
+msgstr ""
+
+msgid "Video decoder"
+msgstr ""
+
+msgid "Active time"
+msgstr ""
+
+msgid "Average"
+msgstr ""
+
+msgid "Highest"
+msgstr ""
+
+msgid "Processor"
+msgstr ""
+
+msgid "Mainboard"
+msgstr ""
+
+msgid "Laptop"
+msgstr ""
+
+#, javascript-format
+msgid "Memory module %d"
+msgstr ""
+
+msgid "USB-C port"
+msgstr ""
+
+#, javascript-format
+msgid "Fan %d"
+msgstr ""
+
+#, javascript-format
+msgid "Input %d"
+msgstr ""
+
+#, javascript-format
+msgid "Sensor %d"
+msgstr ""
+
+#, javascript-format
+msgid "Package id %d"
+msgstr ""
+
+msgid "Voltage"
+msgstr ""
+
+msgid "Current"
+msgstr ""
+
+msgid "Charge"
+msgstr ""
+
+msgid "State"
+msgstr ""
+
+msgid "Time left"
+msgstr ""
+
+msgid "Energy"
+msgstr ""
+
+msgid "Energy when full"
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
+msgid "Charge cycles"
+msgstr ""
+
+msgid "Load, 1 minute"
+msgstr ""
+
+msgid "Load, 5 minutes"
+msgstr ""
+
+msgid "Load, 15 minutes"
+msgstr ""
+
+msgid "Running threads"
+msgstr ""
+
+msgid "Threads"
+msgstr ""
+
+msgid "Up for"
+msgstr ""
+
+msgid "Open files"
+msgstr ""
+
+msgid "Waiting for the processor"
+msgstr ""
+
+msgid "Waiting for memory"
+msgstr ""
+
+msgid "Network"
+msgstr ""
+
+msgid "Storage"
+msgstr ""
+
+msgid "Sensors"
+msgstr ""
+
+msgid "Graphics"
+msgstr ""
+
+msgid "Battery"
+msgstr ""
+
+#, javascript-format
+msgid "%s of %s"
+msgstr ""
+
+#, javascript-format
+msgid "%s free of %s"
+msgstr ""
+
+#, javascript-format
+msgid "Wi-Fi %s"
+msgstr ""
+
+#, javascript-format
+msgid "Average %s"
+msgstr ""
+
+#, javascript-format
+msgid "Up for %s"
+msgstr ""
+
+msgid "Asleep"
+msgstr ""
+
+#, javascript-format
+msgid "Full in %s"
+msgstr ""
+
+#, javascript-format
+msgid "%s left"
+msgstr ""
+
+msgid "Charging"
+msgstr ""
+
+msgid "Discharging"
+msgstr ""
+
+msgid "Not charging"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Swap "
+msgstr ""
+
+msgid "R "
+msgstr ""
+
+msgid "W "
+msgstr ""
+
+msgid "Load "
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid ""
+"The Fathom service is not installed. Install the package that came with this "
+"extension."
+msgstr ""
+
+msgid "The Fathom service does not answer. Trying again…"
+msgstr ""
+
+msgid "Top bar"
+msgstr ""
+
+msgid "Shown metrics"
+msgstr ""
+
+msgid "Add…"
+msgstr ""
+
+msgid "Place"
+msgstr ""
+
+msgid "Part of the top bar"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Center"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Place inside that part"
+msgstr ""
+
+msgid "0 = first, -1 = last"
+msgstr ""
+
+msgid "Look"
+msgstr ""
+
+msgid "Show icons"
+msgstr ""
+
+msgid "An icon next to each value in the top bar"
+msgstr ""
+
+msgid "Fixed width"
+msgstr ""
+
+msgid "Reserve room for the widest value so the top bar does not move"
+msgstr ""
+
+msgid "Highlight warnings"
+msgstr ""
+
+msgid "Color values that reach their warning or critical limit"
+msgstr ""
+
+msgid "Update interval"
+msgstr ""
+
+msgid "Seconds between updates of the top bar"
+msgstr ""
+
+msgid "Menu"
+msgstr ""
+
+msgid "Cards"
+msgstr ""
+
+msgid "Behavior"
+msgstr ""
+
+msgid "Seconds between updates while the menu is open"
+msgstr ""
+
+msgid "Hide inactive sensors"
+msgstr ""
+
+msgid "Leave out fans and inputs that report nothing"
+msgstr ""
+
+msgid "System monitor"
+msgstr ""
+
+msgid "Desktop file id or command, empty to find one automatically"
+msgstr ""
+
+msgid "Units"
+msgstr ""
+
+msgid "Celsius (°C)"
+msgstr ""
+
+msgid "Fahrenheit (°F)"
+msgstr ""
+
+msgid "Network traffic"
+msgstr ""
+
+msgid "Bytes"
+msgstr ""
+
+msgid "Bits"
+msgstr ""
+
+msgid "Sizes"
+msgstr ""
+
+msgid "GiB (1024)"
+msgstr ""
+
+msgid "GB (1000)"
+msgstr ""
+
+msgid "Extra digit"
+msgstr ""
+
+msgid "One more digit after the decimal point"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Service"
+msgstr ""
+
+msgid "Checking…"
+msgstr ""
+
+msgid "Vitals settings"
+msgstr ""
+
+msgid "Take the settings of the Vitals extension over again"
+msgstr ""
+
+msgid "Take over settings of Vitals again"
+msgstr ""
+
+msgid "Debug logging"
+msgstr ""
+
+msgid "Verbose logging to the journal"
+msgstr ""
+
+msgid "Not on this machine at the moment"
+msgstr ""
+
+msgid "Move up"
+msgstr ""
+
+msgid "Move down"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Add metric"
+msgstr ""
+
+msgid "The service is not running."
+msgstr ""
+
+msgid "Search metrics"
+msgstr ""
+
+msgid "No metric matches."
+msgstr ""
+
+#, javascript-format
+msgid "Version %s"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
+
+msgid "Does not answer"
+msgstr ""

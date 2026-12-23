@@ -169,6 +169,8 @@ export class Runtime {
         setDebugLogging(this.settings.get('debug-logging'));
         if (keys.has('panel-box') || keys.has('panel-index'))
             this.place();
+        if (keys.has('vitals-imported') && this.service.catalog)
+            this.importVitals(this.service.catalog);
         this.fillPanel();
         if (['cards', 'hide-inactive', 'highlight', 'extra-digit', 'temperature-unit', 'network-unit', 'size-unit']
             .some(key => keys.has(key as SettingKey)))

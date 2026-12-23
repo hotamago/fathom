@@ -151,6 +151,7 @@ fn driver(name: &str) -> String {
         "ath12k",
         "igc",
         "ixgbe",
+        "acpitz",
         "hidpp_battery",
     ];
     let known =
