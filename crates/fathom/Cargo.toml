@@ -14,13 +14,13 @@ path = "src/main.rs"
 [dependencies]
 fathom-core = { path = "../fathom-core" }
 anyhow.workspace = true
-clap = { version = "4", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
+clap = { version = "4", default-features = false, features = ["std", "derive", "help", "usage", "error-context", "env"] }
 futures-util = { version = "0.3", default-features = false }
 sd-notify = "0.5"
 tokio = { version = "1", features = ["rt", "macros", "sync", "time", "signal"] }
 tracing.workspace = true
 tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "env-filter"] }
-zbus = { version = "6", default-features = false, features = ["tokio", "service"] }
+zbus = { version = "6", default-features = false, features = ["tokio", "proxy", "service"] }
 
 [dev-dependencies]
 tempfile.workspace = true
