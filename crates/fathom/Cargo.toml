@@ -1,0 +1,26 @@
+[package]
+name = "fathom"
+description = "System monitor service and command line for the Fathom GNOME Shell extension"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "fathom"
+path = "src/main.rs"
+
+[dependencies]
+fathom-core = { path = "../fathom-core" }
+anyhow.workspace = true
+clap = { version = "4", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
+futures-util = { version = "0.3", default-features = false }
+sd-notify = "0.5"
+tokio = { version = "1", features = ["rt", "macros", "sync", "time", "signal"] }
+tracing.workspace = true
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "env-filter"] }
+zbus = { version = "6", default-features = false, features = ["tokio", "service"] }
+
+[dev-dependencies]
+tempfile.workspace = true

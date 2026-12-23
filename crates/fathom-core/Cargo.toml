@@ -1,0 +1,18 @@
+[package]
+name = "fathom-core"
+description = "Reads hardware and system metrics from procfs, sysfs and NVML without blocking on a broken sensor"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+nvml-wrapper = "0.13"
+procfs-core = { version = "0.18", default-features = false }
+rustix = { version = "1", features = ["fs", "time", "system"] }
+tracing.workspace = true
+
+[dev-dependencies]
+rustix = { version = "1", features = ["fs"] }
+tempfile.workspace = true

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The few Vitals keys that Fathom takes over once. Only Fathom itself loads this file. -->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.vitals" path="/org/gnome/shell/extensions/vitals/">
+    <key name="hot-sensors" type="as"><default>[]</default></key>
+    <key name="position-in-panel" type="i"><default>2</default></key>
+    <key name="update-time" type="i"><default>5</default></key>
+    <key name="unit" type="i"><default>0</default></key>
+    <key name="use-higher-precision" type="b"><default>false</default></key>
+    <key name="hide-icons" type="b"><default>false</default></key>
+    <key name="fixed-widths" type="b"><default>true</default></key>
+    <key name="network-speed-format" type="i"><default>0</default></key>
+    <key name="memory-measurement" type="i"><default>1</default></key>
+    <key name="monitor-cmd" type="s"><default>''</default></key>
+  </schema>
+</schemalist>

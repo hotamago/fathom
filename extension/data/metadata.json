@@ -1,0 +1,11 @@
+{
+  "uuid": "fathom@hotamago.github.io",
+  "name": "Fathom",
+  "description": "System monitor for the top bar: processor, memory, temperatures, fans, power, network, disks, battery and graphics cards, with short graphs. All reading happens in a small Rust service, so the shell never waits for a sensor. Needs the fathom service (see the homepage).",
+  "shell-version": ["50"],
+  "session-modes": ["user"],
+  "settings-schema": "org.gnome.shell.extensions.fathom",
+  "gettext-domain": "fathom",
+  "url": "https://github.com/hotamago/fathom",
+  "version-name": "0.1.0"
+}

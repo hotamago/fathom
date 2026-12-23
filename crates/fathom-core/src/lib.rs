@@ -1,0 +1,1 @@
+//! Metric sources of Fathom.
